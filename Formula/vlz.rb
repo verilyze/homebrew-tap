@@ -14,8 +14,8 @@ class Vlz < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/verilyze/verilyze/releases/download/v0.16.0/vlz-0.16.0-macos-aarch64.tar.gz"
-      sha256 "8e9891d32eb34859697d2b5517efa13e30558405339c79490652c147948a018f"
+      url "https://github.com/verilyze/verilyze/releases/download/v0.17.0/vlz-0.17.0-macos-aarch64.tar.gz"
+      sha256 "fdc8fefb1d9cfe6b32be1dbfe212e5e94e372e78b21a8a232cf0e2458a2467c9"
     end
     on_intel do
       odie "vlz has no Homebrew archive for Intel macOS; build from source with cargo install vlz --locked"
@@ -24,12 +24,12 @@ class Vlz < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/verilyze/verilyze/releases/download/v0.16.0/vlz-0.16.0-linux-x86_64-musl.tar.gz"
-      sha256 "ebe03f4965f7a3544995d9e33c4bf79dcb05847bd8f7452e29e79ea597bca0fb"
+      url "https://github.com/verilyze/verilyze/releases/download/v0.17.0/vlz-0.17.0-linux-x86_64-musl.tar.gz"
+      sha256 "1ccd1e554fb433f012e2b71489f2debf9ffa10bfe3f7722fffa047eaa44d456d"
     end
     on_arm do
-      url "https://github.com/verilyze/verilyze/releases/download/v0.16.0/vlz-0.16.0-linux-aarch64-musl.tar.gz"
-      sha256 "5febbe42c63792bae0104ccac69695e08510ec2812a0338476e114b06b6b10c3"
+      url "https://github.com/verilyze/verilyze/releases/download/v0.17.0/vlz-0.17.0-linux-aarch64-musl.tar.gz"
+      sha256 "75f07721f7c75af27dc1c3e827a181e312d5ad279883bf66cd8a92c6df36f9bf"
     end
   end
 
